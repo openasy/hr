@@ -195,6 +195,8 @@ a password then add an authenticator app before they add members and tokens (ADR
 | `HR_CONFIG` | `/config/hr.yaml` | The settings file |
 | the variables the file names | | The mail password and Identity's provisioning token |
 | `OPENASY_PRODUCTS` | | The install's other OpenAsy products, for the product switcher |
+| `OPENASY_BACKUP_DIR` | `backups/` next to the database | Where the encrypted copies of the database go, one a day and one before each upgrade. Better on another disk; [how to restore one](https://github.com/openasy/auth#backups) |
+| `OPENASY_BACKUP_KEEP` | `7,4,12` | How many daily, weekly and monthly copies to keep, or `off` |
 | `HR_SECRETS_KEY_FILE` | `/run/secrets/openasy-kek` | 32-byte key-encryption key; required |
 | `HR_DB` | `/data/hr.db` | SQLite file (WAL), on the `/data` volume |
 | `HR_METRICS_PORT` | | Serve `/metrics` on this port only (ADR 0026) |

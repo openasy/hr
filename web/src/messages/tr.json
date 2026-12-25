@@ -13,6 +13,8 @@
     "members": "Üyeler",
     "signIn": "Giriş",
     "apiTokens": "API anahtarları",
+    "auditLog": "Denetim kaydı",
+    "backups": "Yedekler",
     "account": "Hesap"
   },
   "roles": {
@@ -44,6 +46,10 @@
     "signinDetail": "Kişilerin nasıl giriş yaptığı: parolalar ve OIDC ile kimlik sağlayıcılar.",
     "tokens": "API anahtarları",
     "tokensDetail": "Betikler ve diğer ürünler için, her biri tek bir rol ve bitiş tarihiyle anahtarlar. Payroll için izleyici anahtarı gerekir.",
+    "audit-log": "Denetim kaydı",
+    "audit-logDetail": "Kim ne yaptı ve ne reddedildi.",
+    "backups": "Yedekler",
+    "backupsDetail": "Bu ürünün veritabanı kopyaları ve geri yükleme.",
     "adminsOnly": "Bunu yalnızca adminler görür",
     "askAnAdmin": "Bu HR'ın adminlerinden birine sorun.",
     "hrOnly": "Bu İK içindir: izleyici rolü ve üstü",
