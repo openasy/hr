@@ -136,8 +136,6 @@ md. 59). Each person's look is logged.
 **Calendar** reads `GET /api/v1/absences?from=&to=` and shows each as busy for the person's work email. A caller
 that does not read the person's leave sees that they are away, not the type.
 
-Payroll, Time and Calendar are not built yet; these are HR's side of the links their stories name.
-
 ## CSV import
 
 `POST /api/v1/import` with the file's text, comma or semicolon separated, with a header in English or Turkish
