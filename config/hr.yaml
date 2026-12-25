@@ -96,7 +96,6 @@ retention:
 notify:
   hr: [hr@example.com] # leave waiting for HR and documents that expire
 
-
 # mail:
 #   host: smtp.example.com
 #   port: 587
